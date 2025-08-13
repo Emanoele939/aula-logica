@@ -1,0 +1,5 @@
+export let nota1=8
+let nota2=6
+let nota3=4
+const media=(nota1+nota2+nota3)
+console.log("media")
